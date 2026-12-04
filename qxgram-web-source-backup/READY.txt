@@ -1,0 +1,4 @@
+﻿file: qxgram-web-source-backup-2026-12-04.zip
+size_bytes: 36325
+sha256: 87ac98c10bd90250913ed85294e417d91366fafd225c4b8c87aa23f66e960bb1
+note: Clean source backup (server/ + web/ + HANDOFF.md). No .env, no secrets, no node_modules.
